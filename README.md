@@ -6,18 +6,23 @@ Free Claude skills from [co.labs](https://github.com/co-labs-builds), for founde
 
 ## Find your buyer
 
-Claude asks about your product, one question at a time, and helps you work out who really buys it and what they use it for.
+Claude interviews you about your product, researches your market, and builds you a report on who to sell to first.
 
-It starts with what you sell and how far along you are. Then it asks about real customers: who said yes, what was going on when they bought, what words they used and how they found you.
+It asks one question at a time: what you sell, who it has worked for, what changed for them, and what they'd tried before. Then it looks up the niches you could go after and what else those buyers spend money on.
 
-You end up with a page that has:
+Your report has:
 
-- Two or three buyer personas, each with specific use cases
-- Which one to start with, and how sure you can be
-- What you still don't know, and who to ask
-- One thing to try this week
+- The niche to start with, and why
+- A clear picture of your buyer
+- What one more sale or win is worth to them
+- How big each niche is
+- What else they could buy to get the same result, with prices
+- Five reasons they'd buy, with a hook for each
+- What to test before you spend money on marketing
 
-It takes about 20 minutes, or about 10 if you don't have customers yet. If you don't know an answer, say so. It's told to mark the gaps, not fill them in.
+Expect 10 to 15 questions, then a few minutes of research. If you don't know an answer, say so. Claude will look for it, or turn it into something to test.
+
+The research needs web search turned on in Claude. Without it you still get a report, but the market sizes and competitor prices may be missing.
 
 ### Get it
 

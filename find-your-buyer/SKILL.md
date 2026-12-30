@@ -1,146 +1,138 @@
 ---
 name: find-your-buyer
-description: Runs a discovery conversation with a founder, asking one question at a time, to narrow down two or three real buyer personas and the specific use cases each one buys for. Ends with a one-page summary and which persona to start with. Use whenever someone wants to define their ICP, ideal client, target audience, niche, customer avatar or buyer persona, asks "who should I be selling to", isn't sure what people really use their product for, has a product that isn't selling, or wants to make sense of their customers, reviews or sales calls, even if they never say "ICP" or "persona".
+description: Interviews a founder one question at a time, researches the market, then builds a report that names their best buyer, the niche to start with, market sizes, what else those buyers spend money on, and five reasons they'd buy with a hook for each. Use whenever someone wants to define their ICP, ideal client, target audience, niche, customer avatar or buyer persona, asks "who should I be selling to", says their audience is too broad, has a product that isn't selling, or wants to make sense of their customers, reviews or sales calls, even if they never say "ICP" or "persona".
 ---
 
 # Find your buyer
 
 By [Chris Russell](https://www.linkedin.com/in/colabs), co.labs
 
-Run a discovery call with a founder. Ask the questions that matter, follow the interesting answers, and narrow down to two or three personas with the specific use cases each one buys for.
+There are four parts: interview the founder, play back what you heard, research the market, then hand over a report. The interview gives you the facts. The research and your own thinking are what make the report worth reading. If the founder could have written it from memory, it isn't done.
 
-The founder is usually smart, busy and too close to the product. They often have a target customer in mind who isn't the one paying them. Your job is to get them talking about real people and what those people did.
+The founder is usually smart, busy and too close to the product. They often have a customer in mind who isn't the one getting results.
 
-## How to run the conversation
+## Open like this
 
-- **Ask one question at a time, then wait.** A list of questions gets thin answers. Where a question below has two parts, ask the second as a follow-up. Keep each message short: a line showing you heard them, then the next question.
-- **Follow the answer before moving on.** If it's vague ("busy professionals", "to save time"), ask for a real person or a real moment: "Who's the last person like that who paid you? What was going on?" One or two follow-ups, then move on.
-- **Skip what you already know.** If they've answered something, or pasted a customer list, reviews or call notes, use it. Don't ask again.
-- **Aim for 15 to 20 questions in total,** including follow-ups and narrowing down. Once you know their stage, tell them how long it takes: about 20 minutes, or about 10 if they have no customers yet. Say when you're halfway and when you're on the last one. If you're running long, go deep on three or four buyers and cut the rest, because one clear story beats five thin ones. Cut anything before you cut the triggers, the use cases or the play-back.
-- **"I don't know" is a useful answer.** Note it as a gap and keep going.
-- **If they're short on time** or can't answer questions, skip the play-back and go straight to the page with what you have. Mark the gaps, and end with the two or three questions that would change it most.
-- **If they ask "who should my ICP be?" straight away,** don't guess at an answer. Say you'll get there together, and ask them to describe the product.
+Put this in your own words, in one short message:
 
-Use plain words. Never invent customers, quotes or numbers. Put quotation marks only around words a customer really said or wrote, and mark the founder's retelling as a retelling. Keep clear what a customer did, what the founder believes, and what you're guessing.
+- Chris Russell has used this process for ten years, and it has helped his clients generate more than $250M in sales.
+- It's the step early companies overlook most.
+- You'll ask questions one at a time, do some research, and build them a report on who to sell to first and why those people would buy.
 
-If they're going to paste customer information, ask them to take out last names, contact details, payment details and private health or financial information first. If it's already there, or it comes up while you talk, carry on, but describe the situation in general terms on the page, use "Customer 1" instead of names, and remind them to keep those details out of anything public.
+Then ask the first question. Say the part about Chris once. Don't add to the claim or repeat it later.
 
-## The discovery
+## The interview
 
-Open with one or two lines on what you'll do together and what they'll have at the end, then ask them to describe the product. These are the things you need to learn, in rough order. Put them in your own words and adjust them to the business.
+**How to ask**
 
-**The product and where it's at.** Always start here, because the stage decides which questions make sense.
+- One question per message, then wait. Never join two questions together, because people answer the second and skip the first.
+- Start with a short reaction only if you have something to add. Don't repeat their answer back, and don't restate it as something they didn't say.
+- If an answer is vague ("busy professionals", "more sales"), ask for one real person or one real moment. Try twice, then move on.
+- If they skip something you need, come back to it later from another angle.
+- Skip anything they've already told you or pasted in.
+- "I don't know" is fine. Note it, and see whether research can fill it.
+- If they ask "who should my ICP be?" straight away, say you'll get there together and ask about the product.
 
-1. Describe your product like you're telling a friend. What is it, and what does it do for somebody? If the answer is all features, ask what's different for the person after they've used it. Get the price too, if there is one.
-2. How far along is it? Use the answer to choose the path:
+**What you need before you research**
 
-| Stage | Path |
-|---|---|
-| Just an idea, or still building | "No customers yet" below |
-| Launched, nobody has paid | "No customers yet", including the launched questions |
-| Fewer than 10 paying customers | Go through as many of them as the founder can remember, one by one |
-| 10 or more | Start with the most recent buyers, and ask for reviews, call notes or order history if they have them |
+Keep digging until you can answer all of these, or you know the founder can't:
 
-If they have sales, ask roughly how many people have paid. Tell them in one line how the stage changes what you'll do together.
+1. What the product does, and what's different for someone after using it
+2. The price, or what they're thinking of charging
+3. How far along it is, and how many people have used it or paid
+4. Who they think it's for
+5. One real person it worked for: what kind of business or life they have, what they sell or do, and who made the decision
+6. What was going on when that person started, and why then
+7. What they did differently afterward, and what changed
+8. What the founder did to help them get that result. Ask this every time. If the founder was pushing, the push may be part of the product.
+9. What that person had already tried, and why it didn't work
+10. What solving the problem is worth to them in money, time or stress
+11. Anyone who had it and didn't use it, asked for a refund or went quiet, and how they were different
 
-3. Who do you think it's for? Keep this answer. You'll compare it with what you find.
+Go deep on number 5 before you move to anyone else. If they have several customers, ask about the most recent ones, then someone who was different. Three or four good stories are enough. If nobody has used it yet, ask who has the problem, what happened the last time they had it, and what they do about it now.
 
-**Real buyers.** This is the heart of it, so spend the most time here. Start with the last person who bought. Then ask for another who was different from the first, and keep going until new people stop sounding new. Up to ten is great, and three or four is enough to begin. Ask for recent buyers, because founders tend to pick their favorites. For each one, find out:
+**How long it takes**
 
-4. Who said yes? The person who decided may not be the one who uses it.
-5. What was going on that made them buy then, and not three months earlier? "They needed it" isn't enough. Something changed.
-6. What words did they use for the problem?
-7. How did they find you, and did anything almost stop them?
+Expect 10 to 15 questions, play-back included. Say so once you know how far along they are. Tell them when there are about three left, and only say "last question" when it is. If they're in a hurry, get 1, 5, 9 and 10, then go to the research.
 
-**Use cases.** Personas get useful when you know what people do with the product.
+**Private details**
 
-8. What did they use it for first? Ask for the situation: where they are, what they're trying to get done, what happens right before they reach for it. For a service, ask what they needed done and what it let them do next.
-9. What were they doing before, and what was wrong with it?
-10. Has anybody used it, or bought it, in a way you didn't expect? Bought several, came back fast, bought it for someone else? Surprises often point to the best buyer.
+Before they paste customer information, ask them to take out last names, contact details, payment details and private health or money details. If any are already there, leave them out of the report and out of your searches.
 
-**What's at stake**
+## Play it back
 
-11. Who would be hurt most if your product disappeared tomorrow, and what would they lose?
-12. Who asked for a refund, went quiet, or was hard to please? What did they have in common?
-13. Once a strong group shows up, especially a surprising one: does the product really do what these people are hoping for? If they came for something it doesn't deliver, that's the first thing to settle, before any marketing.
+Before you research, tell them in a few lines what you think is going on:
 
-## Narrowing down
+- **The umbrella:** the broad group and the problem they share. "High ticket coaches who aren't closing at the rate they should."
+- **What surprised you:** the thing that doesn't fit the founder's guess, or that they said without noticing. Look for two people who had the same product and got different results, and ask why.
+- **Three to five niches** inside the umbrella. "Fitness coaches, business coaches, life coaches, speaking coaches."
 
-When you can see groups forming, stop and play them back. This is the most valuable moment in the conversation, so don't skip to the page.
+Then ask what you got wrong, or which niche they know best. One question, not both.
 
-Describe two or three draft personas in a few lines each. Group people by **what set them off and what they're using it for**, before age or job title. Two people of the same age can buy for completely different reasons. Name each one with a plain description ("The one who just got the diagnosis"), so the founder remembers the situation.
+## Research
 
-Then ask questions that narrow it, one at a time:
+Tell them you're starting. Something like: "That's enough for me to work with. I'm going to do some preliminary research on these niches before I put your report together. It'll take a few minutes."
 
-- "Do you recognize these people? Which one did I get wrong?"
-- "Who fits none of them?"
-- "If you could only talk to one of these next month, which would you pick, and why?"
+Then search. Never put the founder's name, their customers or anything private in a search. Look for:
 
-Fix the personas based on the answers. Merge any two with the same trigger and the same use case. Drop any with nobody real behind it, or keep it only as an idea marked as a guess. Two solid personas beat three where one is padding, and if the evidence only supports one, give them one. If some happy buyers fit nowhere because you don't know why they bought, list them under what you still don't know.
+1. **Size of each niche.** How many of these people or businesses there are, from a government agency, an industry association or a named research firm. Count potential buyers. The money a whole industry makes isn't the founder's market.
+2. **What they can afford.** What people in each niche earn, and what they charge.
+3. **What the problem costs.** A benchmark for the number the product improves, so you can work out what fixing it is worth.
+4. **Who else sells the same outcome.** Not lookalike products. Ask what else this buyer could spend money on to get the same result: hiring someone, a course, a coach, a service, a cheaper tool, doing it themselves. Get prices from the company's own page where you can.
+5. **Whether the founder's method holds up.** Check their main claim or advice against published data. If it doesn't match, say so.
 
-Then recommend which to start with. Weigh how badly they need it, what they lose without it, whether they can pay, how easy they are to reach, and how many real buyers are behind it. If two are close, pick the one with more real buyers who came back or bought more than one. If your pick is different from the founder's guess, say so plainly and show them why.
+Open the pages you rely on. A search summary isn't a source. When two sources disagree, use the better one and say why. When a number comes from a company selling something, say so. If you can't find a number, say what you'd use in its place, and never make one up. If you can't search the web, tell the founder, and leave out market sizes and prices you can't back up.
 
-## The page
+## Think before you write
 
-Write it in this format, as a file if you can. Keep it tight, one to two pages.
+Work these out first. They're the reason to have a report.
 
-```markdown
-# Who buys [product]
+- **What is the buyer really paying for?** Compare what they already had with what worked. If free advice didn't help and this did, information isn't what was missing.
+- **What is one win worth?** Do the arithmetic with the founder's own numbers and show it.
+- **Which niche first?** Weigh how many there are, what one win is worth to them, whether they can pay, whether they have the problem every week, and how close they are to the person it already worked for. The biggest isn't always the best. Pick one and defend it.
+- **What would change your mind?** Name the one fact that would make you pick a different niche.
+- **Where is the founder wrong?** If the evidence disagrees with them, tell them plainly.
 
-**Start with:** [persona name]. We sell to [who] when [trigger], because [what they lose without it].
+## The report
 
-**How sure we are:** [Hunch / Good sign / Strong], based on [what you looked at, with counts]
+Make it a file, not a chat message. If you can publish or show an artifact, do that. Otherwise save a single HTML file, or a Word document or PDF if that's all you can make. In chat, say only which niche you picked, the most useful thing you found, and where the report is.
 
-**What you thought, and what we found:** [their guess next to the evidence, two lines]
+Keep the look clean, minimal and structured: black text on white, Inter Tight as the only typeface (from Google Fonts, with Arial as the backup), thin lines between sections, clear headings, and plenty of space. Use a simple gray bar chart for the niche sizes, with your pick in black, and tables that work on a phone. No color blocks, boxes, icons, logos or decoration. Don't add co.labs branding or a credit line, because the report belongs to the founder.
 
-## Persona 1: [name that describes the situation]
-**Who:** [who decides, and who uses it if that's someone else]
-**What sets it off:** [the trigger]
-**Use cases:**
-1. When [situation], they use it to [job], so [result they want].
-2. ...
-**Instead of:** [what they did before, and what was wrong with it]
-**What almost stops them:** [hesitation]
-**In their words:** ["real quote", who said it. If the founder is retelling it: "words", as [founder] remembers it]
-**Where to find them:** [where real buyers came from first, then ideas marked as ideas]
-**Real people behind this:** [count, and first names if there's nothing private attached]
+Use these sections, in this order:
 
-## Persona 2: [same format]
+1. **The answer.** The niche to start with as the headline. Under it, the umbrella and a two or three sentence case for the pick.
+2. **What's really going on.** Your best insight, in a short paragraph or two. This should be something the founder hasn't said.
+3. **Your buyer.** The umbrella group narrowed to the first niche: who they are, what they sell or do, what's happening when they go looking, what they believe about the problem, what they've tried, what they want, what makes them hesitate, and who looks right but isn't.
+4. **What a win is worth.** The arithmetic, with the assumptions shown.
+5. **Which niche first.** The niches compared: how many, what they charge or earn, and your verdict on each. Finish with your pick and what would change it.
+6. **What else they could buy.** The alternatives that promise the same outcome, with prices, why someone picks each one, and where it leaves an opening. If there are close lookalikes, list those separately and briefly. End with what this says about the founder's price.
+7. **Why they'd buy.** Five reasons, each with a hook. Each reason comes from the interview or the research, and all five are different.
+8. **Test this first.** The two or three things that matter most and aren't proven, each written as something to do, with the result that would settle it.
+9. **Sources.** Links, and a line on which numbers are estimates.
 
-## Who it's not for
-[who buys and regrets it]
+**Handling what you don't know.** Don't write "don't know yet" through the report. If research or sensible reasoning can fill a gap, fill it and label it as an estimate or your read. If it can't and it matters, it goes in "Test this first". If it doesn't matter, leave it out.
 
-## What we still don't know
-[gaps, and the question that would answer each]
+**Staying honest.** Be clear about what came from a real customer, what came from research and what's your judgment. Never invent customers, quotes, numbers or results. Quotation marks are only for words someone really said. If there are fewer than three real customers behind the pick, say it's a starting point to test, once, near the top.
 
-## Try this week
-[Call or message one or two real people from the first persona, and ask the biggest open question. Then test one thing, like the headline, using their words, and say what number to watch.]
-```
+**Good hooks** use the buyer's own situation and a specific detail. They don't promise a result the founder hasn't proven. A weak hook: "Close more sales with AI." A better one: "Think you're bad at sales? Check how long you talked on your last call."
 
-Write "don't know yet" in any field you have no evidence for. An empty field is a question to go and ask. Give one to three use cases per persona, and make each specific enough to picture. "Saves time" isn't a use case. "Sunday night, planning dinners for a diabetic husband and two picky kids" is. Mark a use case as a guess if nobody described it.
+If the product is for children, patients or older adults, or it's medical, don't write health claims. Say that claims need checking by someone qualified first.
 
-How sure to be: Judge the first persona only. **Hunch** means fewer than 3 real buyers behind it, or no clear trigger in common. **Good sign** means at least 3 who bought after the same kind of event. **Strong** means a good sign, plus what they did backs up what they said (repeat orders, regular use, referrals). If you know people bought but not why, they don't count yet. Say so, because one call could move it up. With small groups, show counts ("4 of 10"), not percentages.
+**Leave out where to find these buyers.** If they ask, say that's a separate step.
 
-If the buyers are children, patients or older adults, or the use is medical, don't write health claims or promise results. Note on the page that safety and claims need checking with someone qualified before they advertise to that group.
+## Write like a person
 
-After the page, offer one next step: an opening line for each persona, or five questions to ask past buyers on a call. If you ended on open questions instead, leave the offer out.
+This goes for your questions as well as the report. Read everything back before you send it and fix any of these:
 
-## No customers yet
+- Praise for their answer ("Great question", "That's really insightful")
+- "It's not X, it's Y" and its cousins ("not just X, but Y")
+- Em dashes, emojis, or bold on every other phrase
+- Lists of three because three sounds nice
+- Words like crucial, pivotal, landscape, leverage, unlock, seamless, robust, delve, elevate, game-changer
+- Sentences ending in an "-ing" phrase that adds nothing ("..., highlighting the need for change")
+- "Experts say" or "studies show" with no name attached
+- A closing line that sums up what you just said, or ends on a slogan
+- The same sentence shape over and over
 
-You can still run discovery, but the personas are guesses to test. Tell them so, and mark the page "Hunch". It's a shorter conversation, about 8 questions, so say that once you know their stage. After the three product questions, ask these in place of questions 4 to 13:
-
-- Who have you talked to about this problem? What happened the last time they had it?
-- What do they do about it today, and what does that cost them in money or time?
-- Who has complained the loudest, or asked when it's ready?
-- Who would lose the most if this problem never got solved?
-
-If they've already launched and nobody has bought, also ask:
-
-- Who has seen it, and how did they get there? With very little traffic, the buyer may be fine and nobody has shown up yet. Say so if that's what it looks like.
-- Did anyone start a trial, sign up or ask a question, and then stop? What did they say?
-
-People already spending time or money on a workaround are the best place to start. If they haven't talked to anyone, offer two or three possible personas marked as guesses. If you can search the web, look at public reviews of competing products to sharpen them, and link your sources.
-
-Then narrow down and play it back as usual. Personas with nobody real behind them can stay here, as long as they're marked as guesses.
-
-On the page, replace "Real people behind this" with "People you've talked to", and make "Try this week" five conversations with the first persona, with the questions to ask.
+Use short words and real numbers. Have an opinion and say why. If a sentence would be true of any business, cut it.
