@@ -5,7 +5,7 @@ description: Runs a discovery conversation with a founder, asking one question a
 
 # Find your buyer
 
-By Chris Russell, co.labs
+By [Chris Russell](https://www.linkedin.com/in/colabs), co.labs
 
 Run a discovery call with a founder. Ask the questions that matter, follow the interesting answers, and narrow down to two or three personas with the specific use cases each one buys for.
 

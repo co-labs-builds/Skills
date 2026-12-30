@@ -67,6 +67,6 @@ Take out last names, contact details, payment details, and anything private abou
 
 ---
 
-Made by Chris Russell at co.labs. If it tells you something surprising about your customers, I'd love to hear it.
+Made by [Chris Russell](https://www.linkedin.com/in/colabs) at co.labs. If it tells you something surprising about your customers, I'd love to hear it. [Find me on LinkedIn](https://www.linkedin.com/in/colabs).
 
 Free to use, change and share under the [MIT License](LICENSE).
